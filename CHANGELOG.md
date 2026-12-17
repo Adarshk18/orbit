@@ -1,4 +1,26 @@
-# What's new in Swoop
+# What's new in Orbit
+
+## 0.3.0 (17 December 2026)
+
+- **Swoop is now Orbit.** Speech recognition kept hearing "Swoop" as "soup"; "Orbit" is heard right in English and
+  in Hindi. Your Swoop settings and API keys move over by themselves, and saying "Swoop" still works.
+- **Works while you talk.** Orbit starts on the first clear words of an instruction instead of waiting for you to
+  finish. It opens the app or page right away and waits for the end of the sentence before typing, sending or
+  deleting.
+- **No more stopping and repeating.** While a spoken task runs, and for a few seconds after, what you say goes
+  straight to it, even if you ticked "only act when I start with Orbit".
+- **Replies in English or Hinglish.** Never in Devanagari, unless you ask Orbit to type Hindi text that way.
+- **Guide mode.** "Show me how…" or "sikhao…": Orbit points at each step and waits for you to do it.
+- **Remembers what worked** and uses it for similar requests next time (never what you typed).
+- **File jobs in one step** with a PowerShell command that Orbit always shows you to approve first.
+- **Time, AI calls and tokens** shown after every task.
+- **Safer and steadier:** text on web pages that tries to give the AI orders is flagged and not followed, and a task
+  that keeps repeating the same steps is stopped.
+- **Better in Chrome, Edge, Teams, VS Code and other Chromium apps**, which used to show Orbit only one or two
+  buttons on the first look.
+- **Start when I sign in** (Settings): Orbit waits in the tray after every restart.
+- **Speech is recognized on your PC.** No sound leaves it, and Windows' online speech setting isn't needed any more.
+- Typing into Windows 11 Notepad no longer garbles text.
 
 ## 0.2.0 (16 December 2026)
 
