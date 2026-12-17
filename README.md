@@ -8,11 +8,11 @@ right on your screen. You can watch it work and take over at any moment.
 
 ![Orbit's command bar in the middle of a task](docs/images/command-bar.png)
 
-### [⬇ Download Orbit for Windows (zip, about 140 MB)](https://github.com/Adarshk18/orbit/releases/latest/download/Orbit-win-x64.zip)
+### [⬇ Download Orbit for Windows (zip, about 190 MB)](https://github.com/Adarshk18/orbit/releases/latest/download/Orbit-win-x64.zip)
 
 Free. Works on Windows 10 (version 2004 or newer) and Windows 11, 64-bit. Nothing to install: unzip and run.
 If you already have the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0), the
-[smaller zip (about 80 MB)](https://github.com/Adarshk18/orbit/releases/latest/download/Orbit-win-x64-needs-dotnet10.zip)
+[smaller zip (about 130 MB)](https://github.com/Adarshk18/orbit/releases/latest/download/Orbit-win-x64-needs-dotnet10.zip)
 works too. All versions are on the [Releases page](https://github.com/Adarshk18/orbit/releases).
 
 > **Orbit used to be called Swoop.** Speech recognition kept hearing "Swoop" as "soup", so it has a new name that's
@@ -31,6 +31,11 @@ works too. All versions are on the [Releases page](https://github.com/Adarshk18/
   (a phone call, people chatting, a video playing) and ignores whatever isn't meant for it.
 - **Does things for you:** opens apps and websites, searches, fills in text, changes Windows settings, works in
   your browser, Notepad, File Explorer, Office and most other apps.
+- **Instant steps:** "open Notepad", "YouTube kholo", "new tab", "scroll down", "go back" happen the moment you say
+  them, before the AI even answers. The AI then does the rest of the sentence.
+- **Faster voice if you want it, still free:** live words on your PC show what you're saying as you speak (English),
+  or realtime voice with a free Google Gemini key returns your words while you're still talking (Hindi, English,
+  Hinglish).
 - **Teaches you:** ask "Show me how to turn on dark mode" or "sikhao" and Orbit points at each step on screen and
   waits for you to do it, instead of clicking for you.
 - **Gets faster at your tasks:** when a task works, Orbit remembers the route (apps, shortcuts and buttons, never what
@@ -138,6 +143,14 @@ Orbit understands speech by itself, on your PC: **no sound leaves your computer*
 needed. English understands Hinglish. For Hindi in Devanagari, choose Hindi in **Settings > Language & voice > Voice
 language**; if you switch between languages, choose **Any language** (it takes a few seconds longer per instruction).
 
+**Voice recognition** (same Settings page) has three choices, all free:
+
+| Choice | What it does |
+|---|---|
+| **On this PC** (default) | Offline. The words appear about once a second while you speak. |
+| **On this PC + live words** | Also shows what you're saying about every 0.3 s. Offline. Live words are English only; Orbit still acts on the accurate text. |
+| **Realtime: Google Gemini free tier** (experimental) | Streams your speech to Google and gets the words back while you're still talking, in Hindi, English or Hinglish. Needs a free API key from [Google AI Studio](https://aistudio.google.com/apikey) (Settings > Model: pick Google Gemini, paste the key, click Save; you can switch back to your usual model afterwards and the key stays saved). Google may use free-tier audio to improve its products. If it can't connect, Orbit listens on your PC instead. |
+
 ---
 
 ## Staying in control
@@ -155,7 +168,8 @@ language**; if you switch between languages, choose **Any language** (it takes a
 
 - What Orbit sees of your screen (the list of buttons and text in the window you're using, and a screenshot only when
   needed) goes **only to the AI provider you chose**, to decide the next step. Orbit saves no screenshots.
-- While the mic is on, Orbit turns speech into text **on your PC** (no sound is sent anywhere). Phrases that aren't
+- While the mic is on, Orbit turns speech into text **on your PC** (no sound is sent anywhere), unless you choose
+  realtime voice, which sends your speech (not the silence in between) to Google. Phrases that aren't
   dropped right away go to your AI model as text, to decide whether they were meant for Orbit. Turn the mic off for private
   conversations, or tick **"only act when I start with Orbit"** in Settings so nothing else goes to the model.
 - Settings are stored in `%LOCALAPPDATA%\Orbit` and keys in Windows Credential Manager. Nothing is sent to the
@@ -167,6 +181,8 @@ language**; if you switch between languages, choose **Any language** (it takes a
 
 - **Model:** switch provider or model at any time (also from the model button in the bar).
 - **Voice language:** the language Orbit listens in.
+- **Voice recognition:** on this PC, with live words, or Google's realtime voice (see [Talk to it](#5-talk-to-it-optional)).
+- **Instant steps:** on by default; untick it if you'd rather the AI decide every step.
 - **Speak replies aloud:** Orbit reads its answers out (not while the mic is on, so it doesn't hear itself).
 - **Shortcut:** choose another key combination for opening Orbit.
 - **Custom instructions:** for example "Always reply in Hinglish" or "Use Chrome for web pages".
