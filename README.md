@@ -8,12 +8,12 @@ right on your screen. You can watch it work and take over at any moment.
 
 ![Orbit's command bar in the middle of a task](docs/images/command-bar.png)
 
-### [⬇ Download Orbit for Windows (zip, about 140 MB)](https://github.com/Adarshk18/swoop/releases/latest/download/Orbit-win-x64.zip)
+### [⬇ Download Orbit for Windows (zip, about 140 MB)](https://github.com/Adarshk18/orbit/releases/latest/download/Orbit-win-x64.zip)
 
 Free. Works on Windows 10 (version 2004 or newer) and Windows 11, 64-bit. Nothing to install: unzip and run.
 If you already have the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0), the
-[smaller zip (about 80 MB)](https://github.com/Adarshk18/swoop/releases/latest/download/Orbit-win-x64-needs-dotnet10.zip)
-works too. All versions are on the [Releases page](https://github.com/Adarshk18/swoop/releases).
+[smaller zip (about 80 MB)](https://github.com/Adarshk18/orbit/releases/latest/download/Orbit-win-x64-needs-dotnet10.zip)
+works too. All versions are on the [Releases page](https://github.com/Adarshk18/orbit/releases).
 
 > **Orbit used to be called Swoop.** Speech recognition kept hearing "Swoop" as "soup", so it has a new name that's
 > easy to say and hear. Coming from Swoop? Quit Swoop (tray icon > **Quit Swoop**), unzip Orbit and run it: it picks
@@ -189,7 +189,7 @@ language**; if you switch between languages, choose **Any language** (it takes a
 
 ## Updating and removing
 
-- **Update:** download the new zip from the [Releases page](https://github.com/Adarshk18/swoop/releases), close
+- **Update:** download the new zip from the [Releases page](https://github.com/Adarshk18/orbit/releases), close
   Orbit (right-click the tray icon > **Quit Orbit**) and replace the old folder.
 - **Remove:** quit Orbit (tray icon > **Quit Orbit**), untick **Start Orbit when I sign in** if you turned it on, and
   delete its folder. To remove its settings too, delete `%LOCALAPPDATA%\Orbit` (and `%LOCALAPPDATA%\Swoop` if you
